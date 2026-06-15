@@ -1,0 +1,9 @@
+*__pycache__*
+
+Dataset/Data/*
+
+Results/
+Analysis/Explainability/
+Analysis/Explainability_Results/
+Analysis/Neurosynth_Data/
+Analysis/Neurosynth_Maps_Cache/
